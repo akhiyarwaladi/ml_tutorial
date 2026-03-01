@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large files (exceeds GitHub 100MB limit)
+datasets/online-payment-fraud-detection/onlinefraud.csv
